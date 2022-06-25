@@ -19,7 +19,7 @@ Here aroused the idea to create a fully fletched yet lightweight library.
 
 ```Txt
 Why custom Terminal-Styling module instead of Chalk/Colors?
-----------------------------------------------------------------------
+-----------------------------------------------------------
 The simple answer to that would be _Bloat_
 Conventional libraries like chalk/colors.js pack way much functionality with no direct control.
 These extra features comes upon with a price... a price Presentio said against (being lightweight)!
