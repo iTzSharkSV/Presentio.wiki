@@ -25,3 +25,26 @@ Present({
 }, $helpMessage);
      // ^ Msg to print upon use of help argument (ig* -h, --help)
 ```
+
+`2.1- Presentio also includes a built-in fn to ease the process of creating a help message.`
+
+```Typescript
+import Present, { helpTxt } from 'presentio';
+
+const cliCmds = {
+  commands: {
+    prettify: 'add rainbows everywhere'
+  },
+  flags: {
+    rainbow: {
+      alais: 'r',
+      description: 'girl-in-red?',
+      default: false
+    }
+  }
+}
+
+Present({
+  ... // same config as above
+}, helpTxt(cliCmds));
+```
