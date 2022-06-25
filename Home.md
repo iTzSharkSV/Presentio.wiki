@@ -9,8 +9,6 @@
 
 ---
 
-![Presentio's-Logo](https://imgur.com/a/GxMLuDy.png)
-
 ```Txt
 Presentio is an app helper lib, it presents your Cli app and provide extra functionality on top.
 This package requires node.js (https://nodejs.org/en/) as a pear dependency
