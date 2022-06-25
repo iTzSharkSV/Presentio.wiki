@@ -48,3 +48,24 @@ Present({
   ... // same config as above
 }, helpTxt(cliCmds));
 ```
+---
+
+`Expected output from: $ hyper -h/--help (using config from 2.1)`
+
+```Txt
+Title v$version by @author
+An awesome description!
+
+Usage:
+  $ title <commands> [options]
+
+Commands:
+  <!-- cmd: description -->
+  prettify: add rainbows everywhere
+
+Options:
+  <!-- alias, flag: description -->
+  -r, --rainbow: girl-in-red?
+  -h, --help: Print CLI's helpTxt      <!-- Included by default -->
+  -v, --version: Print CLI's version   <!-- Included by default -->
+```
